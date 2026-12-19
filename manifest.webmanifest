@@ -1,0 +1,10 @@
+{
+  "name": "MININT PREPARA",
+  "short_name": "MININT",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#102b50",
+  "icons": [{"src":"logo-minint-prepara.webp","sizes":"512x512","type":"image/webp","purpose":"any"}],
+  "lang": "pt"
+}
